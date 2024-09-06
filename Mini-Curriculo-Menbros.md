@@ -27,3 +27,7 @@
  - Idiomas: Português e Inglês 
  - Habilidades: Python (Análise de Dados - Pandas, Matplotlib), Java básico, C (Análise de Algoritmos), SQL básico
  - LinkedIn: [Enrico Minto Spanier](https://www.linkedin.com/in/EnricoSpanier/)
+
+***
+
+- # Guilherme Vecchi
