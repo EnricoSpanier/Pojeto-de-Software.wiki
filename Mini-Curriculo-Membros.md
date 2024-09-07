@@ -16,7 +16,7 @@
   - Localização: São Paulo - SP  
   - Idiomas: Português e Inglês  
   - Habilidades: Python (Análise de Dados - Pandas, NumPy, Matplotlib), Java (POO, Estruturas de Dados), C (Análise de Algoritmos), SQL básico, Git/GitHub, Pacote Office.  
-  - LinkedIn: [Pedro de Souza Zequi](https://www.linkedin.com/in/pedro-de-souza-zequi/))
+  - LinkedIn: [Pedro de Souza Zequi](https://www.linkedin.com/in/pedro-de-souza-zequi/)
 
 
 ***
