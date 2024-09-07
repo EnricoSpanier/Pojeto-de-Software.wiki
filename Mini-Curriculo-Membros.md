@@ -25,7 +25,7 @@
  - E-mail: enricospanier@gmail.com
  - Localização: São Paulo - SP  
  - Idiomas: Português e Inglês 
- - Habilidades: Python (Análise de Dados - Pandas, Matplotlib), Java básico, C (Análise de Algoritmos), SQL básico
+ - Habilidades: Python, Java básico, C , C++ , SQL básico
  - LinkedIn: [Enrico Minto Spanier](https://www.linkedin.com/in/EnricoSpanier/)
 
 ***
