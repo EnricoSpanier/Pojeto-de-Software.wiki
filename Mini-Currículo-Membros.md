@@ -22,17 +22,17 @@
 ***
 
 - # Enrico Minto Spanier
- - E-mail: enricospanier@gmail.com
- - Localização: São Paulo - SP  
- - Idiomas: Português e Inglês 
- - Habilidades: Python, Java básico, C , C++ , SQL básico
- - LinkedIn: [Enrico Minto Spanier](https://www.linkedin.com/in/EnricoSpanier/)
+  - E-mail: enricospanier@gmail.com
+  - Localização: São Paulo - SP  
+  - Idiomas: Português e Inglês 
+  - Habilidades: Python, Java básico, C , C++ , SQL básico
+  - LinkedIn: [Enrico Minto Spanier](https://www.linkedin.com/in/EnricoSpanier/)
 
 ***
 
 - # Guilherme Vecchi
- - E-mail: guibonotti@gmail.com
- - Localização: São Paulo - SP
- - Idiomas: Português e Inglês
- - Habilidades: Python, Java, C, C++, C#, SQL, R
- - LinkedIn: [Guilherme Vecchi Bonotti Freitas Silveira](https://www.linkedin.com/in/guilherme-vecchi-bonotti-freitas-silveira-bb387029a/)
+  - E-mail: guibonotti@gmail.com
+  - Localização: São Paulo - SP
+  - Idiomas: Português e Inglês
+  - Habilidades: Python, Java, C, C++, C#, SQL, R
+  - LinkedIn: [Guilherme Vecchi Bonotti Freitas Silveira](https://www.linkedin.com/in/guilherme-vecchi-bonotti-freitas-silveira-bb387029a/)
