@@ -1,64 +1,29 @@
-# Casos de Uso - Cinema
+# Diagrama de Casos de Uso: Cinema
 
-## Atores
-- Atendente
-- Cliente
-- Atendente do Bomboniere
+## Atores:
+1. **Atendente** (roxo) - Participa em vários processos principais de compra e cancelamento.
+2. **Cliente** (rosa) - Acessa todas as funções, incluindo compra e cancelamento de ingressos e bomboniere.
+3. **Atendente da Bomboniere** (vermelho e roxo) - Envolvido principalmente nas funções relacionadas à bomboniere.
+4. **Franquia** (laranja) - Atua no processo de identificação de assentos livres.
+5. **Sistema de Pagamento** (verde) - Responsável por processar pagamentos, vinculado aos processos de compra.
 
-## Casos de Uso
+## Casos de Uso:
+1. **Comprar Ingresso** (verde claro) - Relaciona-se com a identificação de assentos livres e envolve pagamento.
+2. **Cancelar Ingresso** (vermelho claro) - O processo de cancelamento pode incluir a identificação de assentos.
+3. **Comprar Bomboniere** (laranja claro) - Envolve a identificação de itens e pagamento.
+4. **Cancelar Bomboniere** (laranja) - Pode envolver a identificação dos itens.
 
-### Compra de Ingresso
-**Ator Principal:** Cliente  
-**Descrição:** O Cliente deseja comprar um ingresso para um filme.  
-**Fluxo Principal:**
-1. O Cliente acessa o sistema de reservas.
-2. O Cliente seleciona o filme e a sessão desejada.
-3. O Cliente escolhe os assentos disponíveis.
-4. O Cliente fornece as informações de pagamento.
-5. O Atendente confirma a compra e emite o ingresso.
-6. O Cliente recebe a confirmação da compra e o ingresso.
+## Relações:
+- O **Cliente** e o **Atendente** interagem com os casos de uso de **compra** e **cancelamento** de ingressos e bomboniere.
+- O **Atendente da Bomboniere** interage com os casos de uso relacionados à **bomboniere**.
+- A **Franquia** está envolvida no processo de **identificação de assentos livres**.
+- O **Sistema de Pagamento** está vinculado aos casos de **compra**, tanto de ingressos quanto de bomboniere.
 
-**Fluxo Alternativo:** 
-- Se o pagamento não for aprovado, o Cliente é notificado e solicitado a tentar novamente.
+### Dependências:
+- A função de **Identificação de assentos livres** está incluída no caso de uso **Comprar Ingresso**.
+- A **Identificação de assentos** pode ser necessária para **Cancelar Ingresso**.
+- A **Identificação de itens** está incluída no caso de uso **Comprar Bomboniere** e pode ser necessária para o **Cancelar Bomboniere**.
 
-### Cancelar Ingresso
-**Ator Principal:** Cliente  
-**Descrição:** O Cliente deseja cancelar um ingresso que comprou anteriormente.  
-**Fluxo Principal:**
-1. O Cliente acessa o sistema de reservas.
-2. O Cliente localiza o ingresso que deseja cancelar.
-3. O Cliente solicita o cancelamento.
-4. O Atendente confirma o cancelamento e processa o reembolso, se aplicável.
-5. O Cliente recebe a confirmação do cancelamento.
-
-**Fluxo Alternativo:**
-- Se o ingresso estiver fora do período de cancelamento permitido, o Cliente é notificado da impossibilidade de cancelamento.
-
-### Compra de Bomboniere
-**Ator Principal:** Cliente  
-**Descrição:** O Cliente deseja comprar itens de bomboniere.  
-**Fluxo Principal:**
-1. O Cliente acessa o sistema de bomboniere.
-2. O Cliente seleciona os itens desejados.
-3. O Cliente fornece as informações de pagamento.
-4. O Atendente do Bomboniere confirma a compra e prepara os itens.
-5. O Cliente recebe a confirmação da compra e retira os itens no balcão.
-
-**Fluxo Alternativo:**
-- Se o pagamento não for aprovado, o Cliente é notificado e solicitado a tentar novamente.
-
-### Cancelar Bomboniere
-**Ator Principal:** Cliente  
-**Descrição:** O Cliente deseja cancelar uma compra de itens de bomboniere.  
-**Fluxo Principal:**
-1. O Cliente acessa o sistema de bomboniere.
-2. O Cliente localiza a compra que deseja cancelar.
-3. O Cliente solicita o cancelamento.
-4. O Atendente do Bomboniere confirma o cancelamento e processa o reembolso, se aplicável.
-5. O Cliente recebe a confirmação do cancelamento.
-
-**Fluxo Alternativo:**
-- Se a compra estiver em um estágio onde o cancelamento não é mais possível, o Cliente é notificado da impossibilidade de cancelamento.
 
 
 ![Diagrama Casos de Uso - Projeto de Software](https://github.com/user-attachments/assets/316a6b93-e111-47cc-a0ab-2d1833476639)
