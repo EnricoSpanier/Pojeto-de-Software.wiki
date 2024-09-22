@@ -17,9 +17,8 @@ Guilherme Vecchi - 10418517
 Pedro Zequi - 10419805
 ***
 
-**Acessar Relatórios de Vendas - Enrico Minto Spanier - 10419775**
+**Acessar Relatórios de Vendas**
 
-[Acessar Relatório de Vendas.pdf](https://github.com/user-attachments/files/17088015/Caso.de.Uso_UC04.pdf)
-
-
+[Caso de Uso UC04.pdf](https://github.com/user-attachments/files/17088055/Caso.de.Uso.UC04.pdf)
+Enrico Minto Spanier - 10419775
 ***
