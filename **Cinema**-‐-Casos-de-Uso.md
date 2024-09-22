@@ -34,4 +34,4 @@
 
 3. **Gerenciar Sessões** - Pedro de Souza Zequi
 
-4. **Acessar Relatório de Vendas** - ?
+4. **Acessar Relatório de Vendas** - Enrico Minto Spanier
