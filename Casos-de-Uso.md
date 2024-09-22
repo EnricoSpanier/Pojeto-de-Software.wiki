@@ -1,16 +1,14 @@
 **Comprar Ingresso**
 
-[Comprar Ingresso.pdf](https://github.com/user-attachments/files/17088023/Comprar.Ingresso.pdf)
+[Caso de Uso UC01.pdf](https://github.com/user-attachments/files/17088046/Caso.de.Uso.UC01.pdf)
 Felipe Gasparino - 10418415
 ***
 
 
 **Cancelar Ingresso**
 
-[Cancelar Ingresso.pdf](https://github.com/user-attachments/files/17088035/Caso.de.Uso.-.Cancelar.Ingresso_Guilherme_Vecchi_10418517.pdf)
-Guilherme Vecchi-10418517
-
-
+[Caso de Uso UC02.pdf](https://github.com/user-attachments/files/17088045/Caso.de.Uso.UC02.pdf)
+Guilherme Vecchi - 10418517
 ***
 
 **Gerenciar Sessões**
