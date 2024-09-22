@@ -9,6 +9,8 @@
 ## Casos de Uso:
 1. **Comprar Ingresso** - Relaciona-se com a identificação de assentos livres e envolve pagamento.
 2. **Cancelar Ingresso** - O processo de cancelamento pode incluir a identificação de assentos. 
+3. **Gerenciar Sessões** - 
+4. **Acessar Relatório de Vendas** -  
 
 ## Relações:
 - O **Cliente** e o **Atendente** interagem com os casos de uso de **compra** e **cancelamento** de ingressos e bomboniere.
