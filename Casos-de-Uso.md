@@ -1,5 +1,6 @@
 **Comprar Ingresso**
 
+[Template de Caso de Uso - Comprar Ingresso FELIPE GASPARINO.pdf](https://github.com/user-attachments/files/17088014/Template.de.Caso.de.Uso.-.Comprar.Ingresso.FELIPE.GASPARINO.pdf)
 
 ***
 
