@@ -6,8 +6,7 @@ Felipe Gasparino - 10418415
 
 
 **Cancelar Ingresso**
-[Cancelar Ingresso.pdf](https://github.com/user-attachments/files/17088024/Cancelar.Ingresso.pdf)
-Guilherme Vecchi
+[Caso de Uso - Cancelar Ingresso_Guilherme_Vecchi_10418517.pdf](https://github.com/user-attachments/files/17088035/Caso.de.Uso.-.Cancelar.Ingresso_Guilherme_Vecchi_10418517.pdf)
 
 
 ***
