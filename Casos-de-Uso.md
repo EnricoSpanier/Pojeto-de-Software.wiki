@@ -1,5 +1,4 @@
 **Comprar Ingresso**
-
 [Comprar Ingresso.pdf](https://github.com/user-attachments/files/17088023/Comprar.Ingresso.pdf)
 Felipe Gasparino - 10418415
 ***
@@ -7,9 +6,7 @@ Felipe Gasparino - 10418415
 
 **Cancelar Ingresso**
 [Cancelar Ingresso.pdf](https://github.com/user-attachments/files/17088024/Cancelar.Ingresso.pdf)
-Guilherme Vecchi
-
-
+Guilherme Vecchi - 10418517
 ***
 
 **Gerenciar Sessões**
