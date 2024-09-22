@@ -18,6 +18,7 @@
 ***
 
 **Acessar Relatórios de Vendas**
+[Caso de Uso_UC04.pdf](https://github.com/user-attachments/files/17088015/Caso.de.Uso_UC04.pdf)
 
 
 ***
