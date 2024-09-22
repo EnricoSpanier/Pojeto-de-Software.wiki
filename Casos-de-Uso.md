@@ -7,6 +7,8 @@
 
 **Cancelar Ingresso**
 
+[Caso de Uso_10418517.pdf](https://github.com/user-attachments/files/17088022/Caso.de.Uso_10418517.pdf)
+
 ***
 
 **Gerenciar Sessões**
