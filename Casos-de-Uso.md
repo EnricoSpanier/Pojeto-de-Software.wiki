@@ -1,13 +1,14 @@
 **Comprar Ingresso**
 
-[Template de Caso de Uso - Comprar Ingresso FELIPE GASPARINO.pdf](https://github.com/user-attachments/files/17088014/Template.de.Caso.de.Uso.-.Comprar.Ingresso.FELIPE.GASPARINO.pdf)
-
+[Comprar Ingresso.pdf](https://github.com/user-attachments/files/17088023/Comprar.Ingresso.pdf)
+Felipe Gasparino - 10418415
 ***
 
 
-**Cancelar Ingresso - Guilherme Vecchi - 10418517**
+**Cancelar Ingresso**
+[Cancelar Ingresso.pdf](https://github.com/user-attachments/files/17088024/Cancelar.Ingresso.pdf)
+Guilherme Vecchi
 
-[Caso de Uso_10418517.pdf](https://github.com/user-attachments/files/17088022/Caso.de.Uso_10418517.pdf)
 
 ***
 
