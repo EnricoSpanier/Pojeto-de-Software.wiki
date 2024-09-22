@@ -13,8 +13,8 @@ Guilherme Vecchi - 10418517
 
 **Gerenciar Sessões**
 
-
-
+[Caso de Uso UC03.pdf](https://github.com/user-attachments/files/17088050/Caso.de.Uso.UC03.pdf)
+Pedro Zequi - 10419805
 ***
 
 **Acessar Relatórios de Vendas - Enrico Minto Spanier - 10419775**
