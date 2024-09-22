@@ -26,12 +26,3 @@
 
 
 ![Diagrama Casos de Uso - Projeto de Software](https://github.com/user-attachments/assets/316a6b93-e111-47cc-a0ab-2d1833476639)
-
-## Especificação dos Casos de Uso:
-1. **Comprar Ingresso** - ?
-
-2. **Cancelar Ingresso** - ?
-
-3. **Gerenciar Sessões** - Pedro de Souza Zequi
-
-4. **Acessar Relatório de Vendas** - Enrico Minto Spanier
