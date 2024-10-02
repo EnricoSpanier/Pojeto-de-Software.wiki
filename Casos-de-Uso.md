@@ -13,7 +13,7 @@ Guilherme Vecchi - 10418517
 
 **Abrir Caixa**
 
-[Caso de Uso UC03.pdf](https://github.com/user-attachments/files/17088050/Caso.de.Uso.UC03.pdf)
+[Caso de Uso UC03.pdf](https://github.com/user-attachments/files/17234671/Especific_Casos_de_Uso_03_Pedro_Zequi.1.pdf)
 Pedro Zequi - 10419805
 ***
 
