@@ -21,7 +21,8 @@
 ## Diagrama Casos de Uso:
 
 
-![Diagrama Casos de Uso - Projeto de Software (3)](https://github.com/user-attachments/assets/ae04075a-ce61-4a95-ba3f-2957843e8629)
+![Diagrama Casos de Uso - Projeto de Software (3)]<img width="543" alt="image" src="https://github.com/user-attachments/assets/614f569e-9ccb-4e00-ae9f-86867d37917b">
+
 
 
 ## Diagrama de Classes:
