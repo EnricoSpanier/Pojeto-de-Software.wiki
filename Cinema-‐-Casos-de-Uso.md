@@ -1,4 +1,4 @@
-# Diagrama de Casos de Uso: Cinema
+# Diagrama de Casos de Uso: Bilheteria de Cinema
 
 ## Atores:
 1. **Atendente** - Participa em vários processos principais de compra e cancelamento.
