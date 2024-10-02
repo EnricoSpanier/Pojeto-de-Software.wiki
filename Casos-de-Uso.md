@@ -11,13 +11,13 @@ Felipe Gasparino - 10418415
 Guilherme Vecchi - 10418517
 ***
 
-**Gerenciar Sessões**
+**Abrir Caixa**
 
 [Caso de Uso UC03.pdf](https://github.com/user-attachments/files/17088050/Caso.de.Uso.UC03.pdf)
 Pedro Zequi - 10419805
 ***
 
-**Acessar Relatórios de Vendas**
+**Sangrar Caixa**
 
 [Caso de Uso UC04.pdf](https://github.com/user-attachments/files/17088055/Caso.de.Uso.UC04.pdf)
 Enrico Minto Spanier - 10419775
