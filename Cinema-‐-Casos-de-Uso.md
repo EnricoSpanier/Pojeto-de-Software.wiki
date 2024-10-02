@@ -21,8 +21,7 @@
 ## Diagrama Casos de Uso:
 
 
-![Diagrama Casos de Uso - Projeto de Software (3)]<img width="543" alt="image" 
-![IMG_6517](https://github.com/user-attachments/assets/19e03019-7134-459b-be4e-39ea6fb17e8d)
+![Diagrama Casos de Uso - Projeto de Software
 
 
 
