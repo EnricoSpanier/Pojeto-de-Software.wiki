@@ -1,8 +1,8 @@
 **Comprar Ingresso**
 
-[Caso de Uso UC01.pdf]
-[Template de Caso de Uso - Comprar Ingresso FELIPE GASPARINO (1).pdf](https://github.com/user-attachments/files/17235319/Template.de.Caso.de.Uso.-.Comprar.Ingresso.FELIPE.GASPARINO.1.pdf)
 
+[Caso de Uso UC01.pdf]
+[Caso de Uso UC01 (2).pdf](https://github.com/user-attachments/files/17235345/Caso.de.Uso.UC01.2.pdf)
 Felipe Gasparino - 10418415
 ***
 
