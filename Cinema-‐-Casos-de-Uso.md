@@ -24,5 +24,5 @@
 - A **Identificação de itens** está incluída no caso de uso **Comprar Bomboniere** e pode ser necessária para o **Cancelar Bomboniere**.
 
 
-![Diagrama Casos de Uso - Projeto de Software (3)](https://github.com/user-attachments/assets/a3d8be24-6712-4d28-8361-a4b3c9bb0c73)
+![Diagrama Casos de Uso - Projeto de Software (3)](https://github.com/user-attachments/assets/ae04075a-ce61-4a95-ba3f-2957843e8629)
 
