@@ -19,6 +19,10 @@
 - O **Gerente** está vinculado aos casos de **Abrir Caixa, Sangrar Caixa, Fechar Caixa**.
 
 ## Diagrama Casos de Uso:
+![c65ee51c-74bd-4556-a293-1e497c247a6b](https://github.com/user-attachments/assets/364c8daa-a70d-4598-8c51-b453a669d8a7)
+
+src="https://github.com/user-attachments/assets/614f569e-9ccb-4e00-ae9f-86867d37917b">
+
 
 
 ![Diagrama Casos de Uso - Projeto de Software
