@@ -27,5 +27,7 @@
 
 
 ## Diagrama de Classes:
+(3)]<img width="543" alt="image" 
+![IMG_6517](https://github.com/user-attachments/assets/19e03019-7134-459b-be4e-39ea6fb17e8d)
 
 src="https://github.com/user-attachments/assets/614f569e-9ccb-4e00-ae9f-86867d37917b">
