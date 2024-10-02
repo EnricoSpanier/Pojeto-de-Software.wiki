@@ -18,7 +18,12 @@
 - O **Banco** está vinculado aos casos de **Cancelar Compra e Comprar Ingresso**.
 - O **Gerente** está vinculado aos casos de **Abrir Caixa, Sangrar Caixa, Fechar Caixa**.
 
+##Diagrama Casos de Uso:
 
 
 ![Diagrama Casos de Uso - Projeto de Software (3)](https://github.com/user-attachments/assets/ae04075a-ce61-4a95-ba3f-2957843e8629)
+
+***
+
+##Diagrama de Classes:
 
