@@ -23,7 +23,6 @@
 
 ![Diagrama Casos de Uso - Projeto de Software (3)](https://github.com/user-attachments/assets/ae04075a-ce61-4a95-ba3f-2957843e8629)
 
-***
 
 ## Diagrama de Classes:
 
