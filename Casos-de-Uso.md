@@ -19,6 +19,7 @@ Pedro Zequi - 10419805
 
 **Sangrar Caixa**
 
-[Caso de Uso UC04.pdf](file:///D:/mackenzie/4%20semestre/Projeto%20de%20software/Caso%20de%20uso.pdf)
+[Caso de Uso UC04.pdf](https://github.com/user-attachments/files/17234626/Caso.de.uso.pdf)
 Enrico Minto Spanier - 10419775
+
 ***
