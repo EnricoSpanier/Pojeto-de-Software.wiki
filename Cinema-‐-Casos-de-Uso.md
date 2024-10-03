@@ -21,8 +21,6 @@
 ## Diagrama Casos de Uso:
 ![c65ee51c-74bd-4556-a293-1e497c247a6b](https://github.com/user-attachments/assets/364c8daa-a70d-4598-8c51-b453a669d8a7)
 
-src="https://github.com/user-attachments/assets/614f569e-9ccb-4e00-ae9f-86867d37917b">
-
 
 
 ![Diagrama Casos de Uso - Projeto de Software
@@ -30,7 +28,6 @@ src="https://github.com/user-attachments/assets/614f569e-9ccb-4e00-ae9f-86867d37
 
 
 ## Diagrama de Classes:
-(3)]<img width="543" alt="image" 
-![IMG_6517](https://github.com/user-attachments/assets/19e03019-7134-459b-be4e-39ea6fb17e8d)
+![Diagrama de Classes](https://github.com/user-attachments/assets/0339374d-3679-43d6-a72e-2858066c88f1)
 
-src="https://github.com/user-attachments/assets/614f569e-9ccb-4e00-ae9f-86867d37917b">
+
