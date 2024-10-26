@@ -28,7 +28,6 @@ Diagrama Casos de Uso - Projeto de Software
 
 
 ## Diagrama de Classes:
-![Diagrama de Classes](https://github.com/user-attachments/assets/0339374d-3679-43d6-a72e-2858066c88f1)
 <img width="775" alt="Classes" src="https://github.com/user-attachments/assets/afb61db9-8322-4b62-b419-9464a816c171">
 
 
