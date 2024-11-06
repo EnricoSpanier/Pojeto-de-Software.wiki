@@ -3,7 +3,7 @@
 
 ###
 
-** Abertura Caixa - Abrir**
+**Abertura Caixa - Abrir**
 ![Diagrama_classes_Pedro](https://github.com/user-attachments/assets/79651335-9547-4a05-90ce-9df705a521f4)
 
 ###
