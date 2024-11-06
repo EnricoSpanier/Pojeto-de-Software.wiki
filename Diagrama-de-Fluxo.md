@@ -1,10 +1,10 @@
 Cinema
 
 
-**Compra de ingresso - **
+**Compra de ingresso - Nome**
 
-**Cancelamento da Compra - **
+**Cancelamento da Compra - Nome**
 
-**Abertura do Caixa - **
+**Abertura do Caixa - Nome**
 
 **Fechamento do Caixa - Enrico Minto Spanier**
