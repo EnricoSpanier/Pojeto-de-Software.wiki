@@ -2,6 +2,10 @@
 ![Fluxo Comprar](https://github.com/user-attachments/assets/afb53721-142e-4858-99d7-833a9afb7ae6)
 
 ###
+**Cancelar ingresso - Cancelar - Guilherme Vecchi Bonotti Freitas Silveira(10418517)**
+![Fluxo Cancelar](https://cdn.discordapp.com/attachments/1286814917613326462/1287238088589971476/image.png?ex=66f0d164&is=66ef7fe4&hm=51c2a7e473a142f1c304dc45230996a1e8e4e9950db98a3aff4e4450c2ee0b99&)
+
+###
 
 **Abertura Caixa - Abrir - Pedro de Souza Zequi (10419805)**
 
