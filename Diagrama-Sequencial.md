@@ -6,4 +6,5 @@
 **Fechamento Caixa - Fechar**
 
 
-![Fluxo Fechar](https://github.com/user-attachments/assets/ec3046aa-a6c7-490f-aaa3-c951ce321ff7)
+![Fluxo Fechar](https://github.com/user-attachments/assets/bd020bc8-7d8d-410e-827a-8e2cacd15fda)
+
