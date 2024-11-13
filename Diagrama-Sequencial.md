@@ -1,5 +1,7 @@
 **Compra de ingresso - Comprar - Felipe Gasparino (10418415)**
-![Fluxo Comprar](https://github.com/user-attachments/assets/afb53721-142e-4858-99d7-833a9afb7ae6)
+![Diagrama_classes_Felipe](https://github.com/user-attachments/assets/7632d0c3-becc-492d-9b76-984532589342)
+
+
 
 ### **Cancelar ingresso - Cancelar - Guilherme Vecchi Bonotti Freitas Silveira(10418517)**
 ![Fluxo Cancelar](https://github.com/user-attachments/assets/cbf5f10f-4c2d-4db6-bc06-218f294e9be5)
