@@ -12,7 +12,8 @@
 
 **Abertura Caixa - Abrir - Pedro de Souza Zequi (10419805)**
 
-![Diagrama_classes_Pedro](https://github.com/user-attachments/assets/79651335-9547-4a05-90ce-9df705a521f4)
+<img width="920" alt="DiagramaSequencia" src="https://github.com/user-attachments/assets/4e79268b-b774-4312-9d6e-0d352a3d19f6">
+
 
 ###
 
