@@ -3,9 +3,8 @@
 
 
 
-### **Cancelar ingresso - Cancelar - Guilherme Vecchi Bonotti Freitas Silveira(10418517)**
-![Diagrama_classes_Guilherme]<img width="505" alt="a" src="https://github.com/user-attachments/assets/fb638826-6fb9-4746-9e15-48124a7ed895">
-
+### **Cancelar ingresso - Guilherme Vecchi Bonotti Freitas Silveira(10418517)**
+![Diagrama_classes_Guilherme]<"https://github.com/user-attachments/assets/948990fd-72d3-4772-90ee-cdabdddb212f">
 
 ###
 
