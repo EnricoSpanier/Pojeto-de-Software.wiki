@@ -10,7 +10,7 @@
 
 
 
-**Abertura Caixa - Abrir - Pedro de Souza Zequi (10419805)**
+### **Abertura Caixa - Abrir - Pedro de Souza Zequi (10419805)**
 
 <img width="920" alt="DiagramaSequencia" src="https://github.com/user-attachments/assets/4e79268b-b774-4312-9d6e-0d352a3d19f6">
 
