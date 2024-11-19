@@ -1,5 +1,5 @@
 **Compra de ingresso - Comprar - Felipe Gasparino (10418415)**
-![Diagrama_classes_Felipe](https://github.com/user-attachments/assets/7632d0c3-becc-492d-9b76-984532589342)
+![Diagrama de Sequência](https://github.com/user-attachments/assets/0d4ee45a-3035-472a-9403-6210cd0ab855)
 
 
 
