@@ -4,3 +4,4 @@
 
 
 ### **Abrir Caixa - Pedro de Souza Zequi - 10419805**
+<img width="846" alt="DiagramaClasseProjeto" src="https://github.com/user-attachments/assets/bdd2ad20-e55b-4663-b6d7-2eb2d646b3eb">
