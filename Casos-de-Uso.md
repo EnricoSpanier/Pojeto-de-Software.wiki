@@ -19,7 +19,8 @@ Pedro Zequi - 10419805
 
 **Fechar Caixa**
 
-[Caso de Uso UC04.pdf](https://github.com/user-attachments/files/17234626/Caso.de.uso.pdf)
+[Caso de Uso UC04.pdf]()
+-attachments/files/17234626/Caso.de.uso.pdf)
 Enrico Minto Spanier - 10419775
 
 ***
