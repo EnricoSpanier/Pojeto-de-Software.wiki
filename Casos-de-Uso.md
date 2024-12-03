@@ -6,6 +6,7 @@ Felipe Gasparino - 10418415
 
 
 **Cancelar Ingresso**
+
 [Caso de Uso UC02.pdf](https://github.com/user-attachments/files/17997800/Caso.de.Uso.UC02.pdf)
 Guilherme Vecchi - 10418517
 ***
