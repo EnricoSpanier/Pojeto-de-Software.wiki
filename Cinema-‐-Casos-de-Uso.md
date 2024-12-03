@@ -8,7 +8,7 @@
 
 ## Casos de Uso:
 1. **Comprar Ingresso** - Relaciona-se com a identificação de assentos livres e envolve pagamento.
-2. **Cancelar Ingresso** - O processo de cancelamento envolve reembolso e pode incluir a identificação de assentos. 
+2. **Cancelar Compra** - O processo de cancelamento envolve reembolso e pode incluir a identificação de assentos. 
 3. **Abrir Caixa** - Abrir caixa pela primeira vez no dia (iniciar operações)
 4. **Sangrar Caixa** - Retirar o Dinheiro excessivo do caixa
 5. **Fechar Caixa** - Encerrar Operações do Caixa
